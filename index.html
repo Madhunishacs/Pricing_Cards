@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tidepool Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="wrap">
+        <header>
+            <h1>Pick the plan that fits your tide</h1>
+            <p>Choose the perfect plan for your needs.</p>
+
+            <div class="toggle">
+                <button id="monthly" class="active" aria-pressed="true">
+                    Monthly
+                </button>
+                <button id="yearly" aria-pressed="false">
+                    Yearly
+                </button>
+            </div>
+        </header>
+
+        <section class="grid">
+
+            <article class="card">
+                <h2>Starter</h2>
+                <p>For solo explorers</p>
+                <h3>₹<span class="price" data-monthly="199" data-yearly="2000">299</span></h3>
+                <p class="unit">per month</p>
+                <ul>
+                    <li>1 workspace</li>
+                    <li>100 notes</li>
+                    <li>Basic search</li>
+                    <li>2 GB storage</li>
+                    <li>Email support</li>
+                </ul>
+                <button class="cta">Start Free Trial</button>
+            </article>
+
+            <article class="card popular">
+                <span class="ribbon">Popular</span>
+                <h2>Pro</h2>
+                <p>For busy creators</p>
+                <h3>₹<span class="price" data-monthly="299" data-yearly="4000">499</span></h3>
+                <p class="unit">per month</p>
+                <ul>
+                    <li>5 workspaces</li>
+                    <li>Unlimited notes</li>
+                    <li>Smart search</li>
+                    <li>50 GB storage</li>
+                    <li>Priority support</li>
+                </ul>
+                <button class="cta">Choose Pro</button>
+            </article>
+
+            <article class="card">
+                <h2>Team</h2>
+                <p>For growing teams</p>
+                <h3>₹<span class="price" data-monthly="499" data-yearly="9000">999</span></h3>
+                <p class="unit">per month</p>
+                <ul>
+                    <li>Unlimited workspaces</li>
+                    <li>Team boards</li>
+                    <li>Roles and permissions</li>
+                    <li>500 GB storage</li>
+                    <li>Dedicated support</li>
+                </ul>
+                <button class="cta">Talk to Us</button>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
