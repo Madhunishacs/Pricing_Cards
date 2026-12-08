@@ -45,15 +45,19 @@ Pricing_Cards/
 
 ## 📸 Screenshots
 
-Add screenshots of the following views:
+ screenshots of the following views:
 
 - Monthly pricing view
+- <img width="690" height="399" alt="image" src="https://github.com/user-attachments/assets/8393470b-e464-40b8-bf61-bd2bab93f8ed" />
 - Yearly pricing view
+- <img width="730" height="399" alt="image" src="https://github.com/user-attachments/assets/b59ddefd-20ee-4a43-b7e6-e5e69b497c7b" />
 - Mobile responsive view
+- <img width="286" height="391" alt="image" src="https://github.com/user-attachments/assets/ccf7b03c-39de-4fd9-a26d-8c0864affd7e" />
 
-## 👩‍💻 Author
 
-**Madhunisha**
+## 👩‍💻 Project Done By:
+
+**Madhunisha Sashikkumar**
 
 ## 📌 Project Purpose
 
